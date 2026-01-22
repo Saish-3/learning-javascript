@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="para">This is a paragraph.</p>
+    <p id="para2">This is a paragraph number 2.</p>
+    <div id = "box" class="section">
+        <span>
+            fghjkl
+        </span>
+        
+    </div>
+    <script>
+        //accessing elements
+        console.log(document.querySelector("p"));
+        console.log(document.querySelector("#p"));
+        console.log(document.getElementsByClassName(""))
+        console.log(document.querySelectorAll("p"));
+        let para = console.log(document.getElementById("para"));
+        let section = document.getElementsByClassName("section");
+        let spantag = document.querySelector("#box");
+        console.log(spantag)
+        console.log(box);
+        console.log(section);
+        
+        let parentNode = document.querySelector("#box");
+        let childNode = document.querySelector("#box span")
+
+
+        //removing elements
+        // parentNode.removeChild(childNode)
+        // remove(childNode);
+
+        //replace
+        // let replaced = childNode.replacewith('p');
+        // console.log(replaced);
+        // div.box('div',"span");
+        // parentNode.replaceChild(childNode,p);
+
+
+        //updating
+        let newnode = document.createElement("p");
+        // newnode.textContent = "this is a new planet";
+        // newnode.style = 'display:inline-block'
+        // parentNode.replaceChild(newnode,childNode);
+        console.log(parentNode.innerHTML);
+        console.log(parentNode.innerText);
+        console.log(parentaNode.textContent);        
+
+        
+    </script>
+</body>
+</html>
